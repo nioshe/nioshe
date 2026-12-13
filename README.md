@@ -1,7 +1,7 @@
-<h1 align="center">Hi there, I'm Anas 👋</h1>
+<a href="https://github.com/nioshe"><img src="assets/banner.svg" width="100%" alt="Anas, Software Engineer and Computer Science student building full-stack apps, backend APIs and AI-enabled software"/></a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=640&lines=Computer+Science+Student;Full-Stack+Web+Developer;Backend+%26+API+Engineering;Building+AI-Enabled+Apps" alt="Computer Science student, full-stack developer, backend and API engineering, AI-enabled apps" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=60A5FA&center=true&vCenter=true&width=640&lines=I+turn+ideas+into+working+web+apps;Clean+APIs.+Reliable+code.+Real+products.;Always+learning%2C+always+shipping" alt="I turn ideas into working web apps. Clean APIs, reliable code, real products." />
 </p>
 
 <p align="center">
@@ -24,43 +24,13 @@ I build full-stack web applications, backend APIs, and AI-enabled software, with
 
 ---
 
-## 🌟 Featured: Gusto Restaurant Platform
+## 🚀 Featured Projects
 
-> **[Gusto](https://github.com/nioshe/web-Resturant)** is a responsive restaurant ordering platform with reservations, authentication, and an admin dashboard, powered by Supabase.
+<a href="https://github.com/nioshe/web-Resturant"><img src="assets/card-gusto.svg" width="100%" alt="Gusto Restaurant Platform: online ordering, reservations, Supabase Auth and an admin dashboard"/></a>
 
-**Key Highlights:**
-- 🛒 **Online Ordering**: menu, cart, dine-in and takeout
-- 📅 **Reservations**: customers book tables, admins manage status
-- 🔐 **Supabase Auth**: secure sign-in for customers and admins
-- 📊 **Admin Dashboard**: track and update orders in one place
-- 💬 **Messaging**: customers can contact the restaurant directly
+<a href="https://github.com/nioshe/rahla-ai"><img src="assets/card-rahla.svg" width="100%" alt="Rahla.AI: Morocco travel-planning API built with Node.js and Express"/></a>
 
----
-
-## 🚀 Projects
-
-<table>
-  <tr>
-    <th>Project</th>
-    <th>Description</th>
-    <th>Stack</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/nioshe/web-Resturant"><b>Gusto</b></a></td>
-    <td>Restaurant ordering, reservations, and admin dashboard</td>
-    <td>JavaScript · Supabase · PostgreSQL</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/nioshe/rahla-ai"><b>Rahla.AI</b></a></td>
-    <td>Morocco travel-planning API with route → controller → service design</td>
-    <td>Node.js · Express · REST</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/nioshe/cgpa_calculator.cpp"><b>Word Scramble</b></a></td>
-    <td>Command-line word game with levels, scoring, and a leaderboard</td>
-    <td>C++17 · STL · File I/O</td>
-  </tr>
-</table>
+<a href="https://github.com/nioshe/cgpa_calculator.cpp"><img src="assets/card-scramble.svg" width="100%" alt="Word Scramble: command-line word game in modern C++17"/></a>
 
 ---
 
@@ -101,7 +71,17 @@ I build full-stack web applications, backend APIs, and AI-enabled software, with
 
 ---
 
-## 📈 Contribution Activity
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nioshe&theme=tokyonight&hide_border=true&background=0B1020&ring=7C3AED&fire=F97316&currStreakLabel=60A5FA" alt="GitHub streak stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nioshe&bg_color=0B1020&color=93C5FD&line=7C3AED&point=60A5FA&area=true&area_color=2563EB&hide_border=true&radius=12" alt="Contribution activity graph" width="100%"/>
+</p>
+
+### 🐍 Contribution Snake
 
 <p align="center">
   <picture>
@@ -118,3 +98,5 @@ I build full-stack web applications, backend APIs, and AI-enabled software, with
 <p align="left">
   <a href="https://github.com/nioshe"><img src="https://img.shields.io/badge/GitHub-@nioshe-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub @nioshe"/></a>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:020617&height=110&section=footer" width="100%" alt=""/>
