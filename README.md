@@ -8,10 +8,55 @@
   <img src="./assets/developer-avatar.png" width="215" alt="Illustrated developer working at a laptop in a dark blue workspace" />
 
   <p>
-    I build full-stack applications, backend and API systems, and AI-enabled software.<br />
-    I am interested in practical products, reliable application architecture, and responsible AI integration.
+    Computer Science student building full-stack web apps, backend APIs, and AI-enabled software.<br />
+    I care about clean architecture, reliable code, and products that solve real problems.
+  </p>
+
+  <p>
+    <a href="#featured-projects">Projects</a> ·
+    <a href="#technical-stack">Stack</a> ·
+    <a href="#current-focus">Focus</a> ·
+    <a href="#connect">Connect</a>
   </p>
 </div>
+
+<img src="./assets/accent-divider.svg" width="100%" alt="" />
+
+## Featured Projects
+
+### [Gusto Restaurant Platform](https://github.com/nioshe/web-Resturant)
+
+> Responsive restaurant ordering platform backed by Supabase.
+
+- Customer menu, cart, dine-in and takeout ordering, and table reservations
+- Supabase authentication with an admin dashboard to manage orders and reservations
+- Built-in customer-to-admin messaging
+
+`JavaScript` `HTML` `CSS` `Supabase Auth` `PostgreSQL` `REST APIs`
+
+---
+
+### [Rahla.AI](https://github.com/nioshe/rahla-ai)
+
+> Morocco travel-planning app with a modular Node.js and Express API.
+
+- Clean route → controller → service architecture
+- Trip-planning and appointment workflows
+- Rule-based recommendation engine (AI provider and database integration planned)
+
+`JavaScript` `Node.js` `Express` `HTML` `CSS` `REST APIs`
+
+---
+
+### [C++ Word Scramble Game](https://github.com/nioshe/cgpa_calculator.cpp)
+
+> Command-line word game written in modern C++17.
+
+- Difficulty levels, scoring, and input validation
+- Persistent leaderboard using file I/O
+- Runtime metrics for each session
+
+`C++17` `STL` `File I/O` `Regular Expressions` `JavaScript`
 
 <img src="./assets/accent-divider.svg" width="100%" alt="" />
 
@@ -44,30 +89,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=white)
 ![npm](https://img.shields.io/badge/npm-1F2937?style=flat-square&logo=npm&logoColor=CB3837)
 
-## Featured Projects
-
-### [Gusto Restaurant Platform](https://github.com/nioshe/web-Resturant)
-
-> A responsive restaurant ordering and operations prototype built with HTML, CSS, JavaScript, and Supabase. It includes a customer-facing menu and cart, dine-in and takeout ordering, reservations, Supabase authentication, an admin dashboard for managing order and reservation statuses, and customer-to-admin messaging.
-
-`JavaScript` `HTML` `CSS` `Supabase Auth` `PostgreSQL` `REST APIs`
-
----
-
-### [Rahla.AI](https://github.com/nioshe/rahla-ai)
-
-> A Morocco travel-planning prototype with a modular Node.js and Express API. It demonstrates route-controller-service architecture, trip-planning and appointment workflows, and deterministic recommendation logic. Database persistence and external AI-provider integration are not currently implemented.
-
-`JavaScript` `Node.js` `Express` `HTML` `CSS` `REST APIs`
-
----
-
-### [C++ Word Scramble and CGPA Experiments](https://github.com/nioshe/cgpa_calculator.cpp)
-
-> A learning repository whose primary implementation is a C++17 command-line word-scramble application with difficulty levels, scoring, validation, file operations, leaderboard data, and runtime metrics. The repository also contains an early, incomplete CGPA interface experiment.
-
-`C++17` `STL` `File I/O` `Regular Expressions` `JavaScript`
-
 ## Current Focus
 
 - Full-stack application development
@@ -79,3 +100,7 @@
 ## Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-@nioshe-4F46E5?style=flat-square&logo=github&logoColor=white)](https://github.com/nioshe)
+
+Open to internships, collaboration, and junior developer opportunities.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:6d28d9,50:1e3a8a,100:020617&amp;height=100&amp;section=footer" width="100%" alt="" />
