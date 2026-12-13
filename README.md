@@ -6,7 +6,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=nioshe&color=2563EB&style=for-the-badge&label=Profile+Views" alt="Profile views"/>
-  <img src="https://img.shields.io/badge/Open_to-Internships-7C3AED?style=for-the-badge" alt="Open to internships"/>
 </p>
 
 ---
