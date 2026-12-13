@@ -74,6 +74,10 @@ I build full-stack web applications, backend APIs, and AI-enabled software, with
 ## 📊 GitHub Stats
 
 <p align="center">
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar with activity radar chart and language breakdown"/>
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=nioshe&theme=tokyonight&hide_border=true&background=0B1020&ring=7C3AED&fire=F97316&currStreakLabel=60A5FA" alt="GitHub streak stats"/>
 </p>
 
