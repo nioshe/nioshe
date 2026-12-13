@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="26" viewBox="0 0 106 26" role="img" aria-label="TypeScript">
+  <rect x="0.5" y="0.5" width="105" height="25" rx="6" fill="#0b1220" stroke="#1e293b"/>
+  <rect x="9" y="9" width="8" height="8" rx="2" fill="#3178c6"/>
+  <text x="24" y="17.2" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#e2e8f0">TypeScript</text>
+</svg>
